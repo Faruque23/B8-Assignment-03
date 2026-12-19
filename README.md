@@ -57,4 +57,4 @@ data. All four queries returned the expected results.
 
 Through this assignment, I learned about primary keys,
 foreign keys, table relationships, joins, WHERE, HAVING,
-GROUP BY and aggregate functions.
+GROUP BY and aggregate functions
